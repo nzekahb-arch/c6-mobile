@@ -12,19 +12,21 @@ box: {
  borderRadius: 20,
   backgroundColor: "blue",
   margin: 20,
-  padding: 20, 
+  padding: 15, 
 },
 text: { 
   color: "white",
   fontSize: 30,
   textAlign: "center",
   fontWeight: "bold",
+}, 
 
-},
-button: { 
-    backgroundColor: "green",
-    margin: 5,
-
+input: {
+    borderColor: "green",
+    borderWidth: 2,
+    padding: 10,
+      borderRadius: 25,
+      marginTop: 10,
 }
   }
 )
